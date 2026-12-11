@@ -1,4 +1,4 @@
-# Notes WordPress Plugin
+# salcode Notes WordPress Plugin
 
 This plugin adds a `Notes` textarea to the Post sidebar in the Gutenberg editor.
 

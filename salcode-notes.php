@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Notes
+ * Plugin Name: salcode Notes
  * Description: Adds a textarea panel to the Post sidebar in the block editor, saved as post meta.
  */
 
@@ -27,10 +27,10 @@ add_action( 'enqueue_block_editor_assets', function () {
 		return;
 	}
 
-	$file = __DIR__ . '/notes.js';
+	$file = __DIR__ . '/salcode-notes.js';
 	wp_enqueue_script(
 		'pst-sidebar-textarea',
-		plugins_url( 'notes.js', __FILE__ ),
+		plugins_url( 'salcode-notes.js', __FILE__ ),
 		[ 'wp-plugins', 'wp-editor', 'wp-edit-post', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n' ],
 		(string) filemtime( $file ),
 		true
